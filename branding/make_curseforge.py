@@ -2,10 +2,8 @@
 import os, re, markdown
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 md = open(os.path.join(ROOT, "MODRINTH.md"), encoding="utf-8").read()
-# On CurseForge the Modrinth badge points at the Modrinth project page instead of the profile.
-md = md.replace('https://modrinth.com/user/Teziiy"><img src="https://img.shields.io/badge/Modrinth-Teziiy-',
-                'https://modrinth.com/mod/rainbows-stuff"><img src="https://img.shields.io/badge/Modrinth-Download-')
-md = md.replace('alt="Modrinth Teziiy"', 'alt="Modrinth Download"')
+# On CurseForge, leave out the Modrinth badge.
+md = re.sub(r'<a href="https://modrinth\.com[^\n]*\n', "", md)
 md += ("\n---\n\n*Made with AI assistance: the code, icon, hat texture and description were generated with Claude, "
        "an AI coding assistant. The ideas, design and in-game testing are by Teziiy. The mod doesn't use AI while it runs.*\n")
 html = markdown.markdown(md, extensions=["tables"])
