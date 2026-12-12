@@ -5,7 +5,7 @@
 	"name": "Rainbows & Stuff",
 	"description": "Smooth, glowing rainbows appear in the sky after storms and on sunny days, stretching between soft clouds. Client-side only.",
 	"authors": ["Teziiy"],
-	"license": "All-Rights-Reserved",
+	"license": "MIT",
 	"icon": "assets/rainbows/icon.png",
 	"environment": "client",
 	"entrypoints": {

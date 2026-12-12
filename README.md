@@ -27,4 +27,4 @@ The mod jar is written to `build/libs/`.
 
 ## Licence
 
-All rights reserved.
+[MIT](LICENSE): free to use, change and share, as long as the copyright notice is kept.
