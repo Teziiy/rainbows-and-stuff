@@ -1,4 +1,4 @@
-# 🌈 Rainbows & Stuff
+![Rainbows & Stuff](branding/banner.png)
 
 A client-side Fabric mod for Minecraft 26.4. Smooth, glowing rainbows appear in the sky after rain, arcing between soft clouds opposite the sun, just like the real thing.
 
