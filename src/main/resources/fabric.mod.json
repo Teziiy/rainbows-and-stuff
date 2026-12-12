@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "rainbows",
+	"version": "${version}",
+	"name": "Rainbows & Stuff",
+	"description": "Smooth, glowing rainbows appear in the sky after storms and on sunny days, stretching between soft clouds. Client-side only.",
+	"authors": ["Teziiy"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/rainbows/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.rainbows.client.RainbowsClient"],
+		"modmenu": ["com.rainbows.client.RainbowsModMenu"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

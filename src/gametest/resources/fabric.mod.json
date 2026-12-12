@@ -1,0 +1,13 @@
+{
+	"schemaVersion": 1,
+	"id": "rainbows-gallery",
+	"version": "1.0.0",
+	"name": "Rainbows & Stuff gallery capture",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": ["com.rainbows.gallery.GalleryCapture"]
+	},
+	"depends": {
+		"rainbows": "*"
+	}
+}
