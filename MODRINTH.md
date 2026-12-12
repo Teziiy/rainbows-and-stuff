@@ -1,5 +1,11 @@
 ![Rainbows & Stuff](https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/banner.png)
 
+<p align="center">
+<a href="https://modrinth.com/user/Teziiy"><img src="https://img.shields.io/badge/Modrinth-Teziiy-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white&labelColor=3a3a3a" alt="Modrinth Teziiy"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff"><img src="https://img.shields.io/badge/GitHub-Source-6e40c9?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="GitHub Source"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff/issues"><img src="https://img.shields.io/badge/Issues-Report%20a%20bug-e5534b?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="Issues Report a bug"></a>
+</p>
+
 <p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_description.png" alt="Description"></p>
 
 Smooth, glowing rainbows now appear in your Minecraft sky. They grow out of one fluffy cloud, arc across the sky, land in another, and slowly dwindle back into the cloud when they fade.

@@ -1,5 +1,11 @@
 ![Rainbows & Stuff](branding/banner.png)
 
+<p align="center">
+<a href="https://modrinth.com/user/Teziiy"><img src="https://img.shields.io/badge/Modrinth-Teziiy-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white&labelColor=3a3a3a" alt="Modrinth Teziiy"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff"><img src="https://img.shields.io/badge/GitHub-Source-6e40c9?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="GitHub Source"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff/issues"><img src="https://img.shields.io/badge/Issues-Report%20a%20bug-e5534b?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="Issues Report a bug"></a>
+</p>
+
 A client-side Fabric mod for Minecraft 26.4. Smooth, glowing rainbows appear in the sky after rain, arcing between soft clouds opposite the sun, just like the real thing.
 
 ![A rainbow over the sea](gallery/01_rainbow.png)
