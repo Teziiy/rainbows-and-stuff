@@ -75,6 +75,53 @@ public final class GalleryCapture implements FabricClientGameTest {
 			teleport(server, x, y, z, yaw, -24f);
 			context.waitTicks(400);
 
+			if ("shaders".equals(System.getenv("RAINBOWS_GALLERY_ONLY"))) {
+				// Quick look at how the rainbow and its clouds come out with a shader pack on.
+				// The pack (a zip in RAINBOWS_SHADER_PACK) is copied in and turned on through Iris, found by reflection.
+				if (System.getenv("RAINBOWS_SHADER_PACK") != null) context.runOnClient(mc -> {
+					try {
+						Path pack = Path.of(System.getenv("RAINBOWS_SHADER_PACK"));
+						Class<?> iris = Class.forName("net.irisshaders.iris.Iris");
+						Path packs = (Path) iris.getMethod("getShaderpacksDirectory").invoke(null);
+						Files.createDirectories(packs);
+						Files.copy(pack, packs.resolve(pack.getFileName()), java.nio.file.StandardCopyOption.REPLACE_EXISTING);
+						Object config = iris.getMethod("getIrisConfig").invoke(null);
+						config.getClass().getMethod("setShaderPackName", String.class).invoke(config, pack.getFileName().toString());
+						config.getClass().getMethod("setShadersEnabled", boolean.class).invoke(config, true);
+						config.getClass().getMethod("save").invoke(config);
+						iris.getMethod("reload").invoke(null);
+					} catch (Exception e) {
+						throw new RuntimeException(e);
+					}
+				});
+				context.waitTicks(100);
+				afterStorm(server);
+				spawn(Rainbow.Kind.DOUBLE);
+				context.waitTicks(Rainbow.CLOUDS_IN + Rainbow.GROW + 12);
+				shot("shader_rainbow");
+				Vector3f foot = context.computeOnClient(mc -> RainbowRenderer.arcDirection(0f, 0.75));
+				if (foot != null) {
+					float fyaw = (float) Math.toDegrees(Math.atan2(-foot.x, foot.z));
+					float fpitch = (float) -Math.toDegrees(Math.asin(foot.y)) - 3f;
+					context.runOnClient(mc -> mc.options.fov().set(40));
+					teleport(server, x, y, z, fyaw, fpitch);
+					context.waitTicks(4);
+					shot("shader_cloud");
+					context.runOnClient(mc -> mc.options.fov().set(100));
+				}
+				// The leprechaun pig mid-run, then a rainbow late in the day, when its clouds are at their darkest.
+				teleport(server, x, y, z, yaw, -24f);
+				afterStorm(server);
+				spawn(Rainbow.Kind.PIG);
+				context.waitTicks(Rainbow.CLOUDS_IN + Rainbow.GROW + Rainbow.PIG_DELAY + Rainbow.PIG_EMERGE + Rainbow.PIG_RUN / 2);
+				shot("shader_pig");
+				server.runCommand("time set " + (morning ? 23300 : 12300));
+				afterStorm(server);
+				spawn(Rainbow.Kind.DOUBLE);
+				context.waitTicks(Rainbow.CLOUDS_IN + Rainbow.GROW + 12);
+				shot("shader_dusk");
+				return;
+			}
 			if ("settings".equals(System.getenv("RAINBOWS_GALLERY_ONLY"))) {
 				// The settings screen at a real window size, over a rainbow, with the mouse out of the way.
 				afterStorm(server);

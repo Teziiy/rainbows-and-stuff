@@ -39,6 +39,11 @@ dependencies {
 	compileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
 	// Also put Mod Menu in the test game (not in the built mod) so its mod list and settings button can be tried.
 	localRuntime "com.terraformersmc:modmenu:${project.modmenu_version}"
+	// Shader testing only (./gradlew runClientGameTest -PshaderMods=<folder with the Sodium and Iris jars>).
+	// Iris's API is looked up by reflection, so nothing of Iris is needed to build the mod.
+	if (project.hasProperty("shaderMods")) {
+		localRuntime fileTree(project.property("shaderMods")) { include "sodium-fabric-*.jar", "iris-fabric-*.jar" }
+	}
 }
 
 processResources {

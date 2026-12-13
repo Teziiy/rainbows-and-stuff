@@ -5,7 +5,6 @@ import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelSubmitContext;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.state.level.CameraRenderState;
 import net.minecraft.util.Mth;
 import net.minecraft.world.level.Level;
@@ -72,6 +71,8 @@ public final class RainbowRenderer {
 	/** Ring layouts and colours depend only on the rainbow, so they are built once per rainbow, not per frame. */
 	private static Rainbow cachedFor;
 	private static RingSet primaryRings, darkRings, secondRings;
+	/** Whether an Iris shader pack is drawing this frame. */
+	private static boolean shaders;
 
 	/** The rainbow is placed as if the sun were between these heights, so /rainbow works at any time of day. */
 	private static final double MIN_EFFECTIVE_SUN = Math.toRadians(3);
@@ -152,7 +153,7 @@ public final class RainbowRenderer {
 	public static void submit(LevelSubmitContext ctx) {
 		Minecraft mc = Minecraft.getInstance();
 		ClientLevel level = mc.level;
-		if (level == null || !level.dimension().equals(Level.OVERWORLD)) {
+		if (level == null || !level.dimension().equals(Level.OVERWORLD) || RainbowPipeline.Iris.inShadowPass()) {
 			return;
 		}
 
@@ -214,7 +215,8 @@ public final class RainbowRenderer {
 				reflectReach
 		);
 
-		ctx.submitNodeCollector().submitCustomGeometry(new PoseStack(), RenderTypes.debugQuads(), frame::draw);
+		shaders = RainbowPipeline.Iris.shadersOn();
+		ctx.submitNodeCollector().submitCustomGeometry(new PoseStack(), RainbowPipeline.RAINBOW, frame::draw);
 		if (rainbow.pig && visible) {
 			frame.submitPig(ctx.submitNodeCollector());
 		}
@@ -392,7 +394,11 @@ public final class RainbowRenderer {
 			if (bands) {
 				drawRings(pose, vc, bow, primaryRings, range, intensity, 1, Float.NaN, 0f);
 				if (darkRings != null) {
-					drawRings(pose, vc, bow, darkRings, range, intensity, 1, Float.NaN, 0f);
+					// Shader packs draw a dark see-through colour as a solid grey sheet (see RainbowPipeline), and
+					// they shade the sky themselves anyway, so the faint dark band is left out with shaders on.
+					if (!shaders) {
+						drawRings(pose, vc, bow, darkRings, range, intensity, 1, Float.NaN, 0f);
+					}
 					drawRings(pose, vc, bow, secondRings, range, intensity, 1, Float.NaN, 0f);
 				}
 				if (config.sparkles && rainbow.sparkles != null) {
@@ -744,7 +750,16 @@ public final class RainbowRenderer {
 			float v = shade * brightness;
 			// Shadowed parts lean slightly blue, like real cumulus.
 			float blue = Math.clamp(v + (1f - shade) * 0.35f * brightness, 0f, 1f);
-			vc.addVertex(pose, x, y, z).setColor(v * tr, (v * 0.99f + 0.01f * blue) * tg, blue * tb, alpha);
+			float r = v * tr, g = (v * 0.99f + 0.01f * blue) * tg, b = blue * tb;
+			if (shaders && r < 0.45f && g < 0.45f && b < 0.5f) {
+				// Shader packs treat a colour this dark as a lightning bolt and draw it solid grey-blue, so dusk
+				// clouds are lifted just past that point, keeping their hue.
+				float lift = 0.52f / Math.max(b, 0.05f);
+				r = Math.min(r * lift, 1f);
+				g = Math.min(g * lift, 1f);
+				b = 0.52f;
+			}
+			vc.addVertex(pose, x, y, z).setColor(r, g, b, alpha);
 		}
 
 		// ---------------------------------------------------------------- leprechaun pig
