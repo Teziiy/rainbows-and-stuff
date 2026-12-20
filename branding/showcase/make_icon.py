@@ -68,8 +68,9 @@ def frame(p):
 def main():
     OUT.mkdir(exist_ok=True)
     frames = [frame(i / N) for i in range(N)]
-    durations = [60] * N
-    durations[-1] = 1400  # hold the finished bow
+    # Open on the finished bow (held), then replay the grow: sites that make still thumbnails take the first frame.
+    frames = frames[-1:] + frames[:-1]
+    durations = [1400] + [60] * (N - 1)
     # GIF: flatten onto the page colour around the rounded corners (Modrinth dark theme card)
     pal_frames = []
     for f in frames:
@@ -79,9 +80,9 @@ def main():
     first = pal_frames[0]
     first.save(OUT / "icon.gif", save_all=True, append_images=pal_frames[1:], duration=durations, loop=0,
                disposal=2, optimize=True)
-    frames[-1].save(OUT / "icon.png")
-    frames[-1].resize((64, 64), Image.LANCZOS).save(OUT / "icon_64.png")
-    frames[-1].resize((32, 32), Image.LANCZOS).save(OUT / "icon_32.png")
+    frames[0].save(OUT / "icon.png")
+    frames[0].resize((64, 64), Image.LANCZOS).save(OUT / "icon_64.png")
+    frames[0].resize((32, 32), Image.LANCZOS).save(OUT / "icon_32.png")
     print("icon.gif", (OUT / "icon.gif").stat().st_size // 1024, "KB")
 
 
