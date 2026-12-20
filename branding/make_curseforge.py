@@ -10,5 +10,12 @@ html = markdown.markdown(md, extensions=["tables"])
 html = html.replace('<p align="center">', '<p style="text-align: center;">')
 html = re.sub(r'<p><img alt="Rainbows &amp; Stuff" src="([^"]+)" /></p>',
               r'<p style="text-align: center;"><img src="\1" alt="Rainbows &amp; Stuff" width="100%" /></p>', html)
+# CurseForge keeps an image's width but drops its height, so size the badges by width instead.
+from PIL import Image
+MEDIA = os.path.join(ROOT, "branding", "showcase", "media")
+def by_width(m):
+    w, h = Image.open(os.path.join(MEDIA, m.group(2))).size
+    return f'{m.group(1)}width="{round(w * int(m.group(3)) / h)}"'
+html = re.sub(r'(<img src="[^"]*/media/(b_\w+\.png)\?[^"]*" alt="[^"]*" )height="(\d+)"', by_width, html)
 open(os.path.join(ROOT, "branding", "curseforge.html"), "w", encoding="utf-8").write(html)
 print(len(html)); print(html[:900])
