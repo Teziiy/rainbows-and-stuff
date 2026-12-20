@@ -75,6 +75,10 @@ public final class GalleryCapture implements FabricClientGameTest {
 			teleport(server, x, y, z, yaw, -24f);
 			context.waitTicks(400);
 
+			if ("showcase".equals(System.getenv("RAINBOWS_GALLERY_ONLY"))) {
+				new ShowcaseCapture(context, server, out, view, 63).run();
+				return;
+			}
 			if ("shaders".equals(System.getenv("RAINBOWS_GALLERY_ONLY"))) {
 				// Quick look at how the rainbow and its clouds come out with a shader pack on.
 				// The pack (a zip in RAINBOWS_SHADER_PACK) is copied in and turned on through Iris, found by reflection.

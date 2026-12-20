@@ -1,76 +1,144 @@
-![Rainbows & Stuff](https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/banner.png)
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/logo.webp?v=2" alt="Rainbows & Stuff" width="100%"></p>
+
+<p align="center"><b>Real rainbows for Minecraft.</b><br>They grow out of the clouds when the rain stops, arc across the sky, and melt away again.</p>
 
 <p align="center">
-<a href="https://modrinth.com/user/Teziiy"><img src="https://img.shields.io/badge/Modrinth-Teziiy-1bd96a?style=for-the-badge&logo=modrinth&logoColor=white&labelColor=3a3a3a" alt="Modrinth Teziiy"></a>
-<a href="https://github.com/Teziiy/rainbows-and-stuff"><img src="https://img.shields.io/badge/GitHub-Source-6e40c9?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="GitHub Source"></a>
-<a href="https://github.com/Teziiy/rainbows-and-stuff/issues"><img src="https://img.shields.io/badge/Issues-Report%20a%20bug-e5534b?style=for-the-badge&logo=github&logoColor=white&labelColor=3a3a3a" alt="Issues Report a bug"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/b_github.png?v=2" alt="Source on GitHub" height="34"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff/issues"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/b_issues.png?v=2" alt="Report a bug" height="34"></a>
+<a href="https://github.com/Teziiy/rainbows-and-stuff/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/b_licence.png?v=2" alt="MIT licence" height="34"></a>
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/b_client.png?v=2" alt="Client-side" height="34">
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_description.png" alt="Description"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_grow.webp?v=2" alt="A rainbow growing out of a cloud over the sea" width="100%"></p>
 
-Smooth, glowing rainbows now appear in your Minecraft sky. They grow out of one fluffy cloud, arc across the sky, land in another, and slowly dwindle back into the cloud when they fade.
+<p align="center">It starts as a puff of cloud. Then a band of colour reaches out, arcs over the sea and lands in a second cloud.<br>Smooth gradients, feathered edges, not a pixel in sight.</p>
 
-**Client-side only.** Install it and join any server, vanilla included. The server doesn't need the mod.
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_weather.webp?v=2" alt="After the storm" width="100%"></p>
 
-### ☀️ Realistic rainbows
-Rainbows follow real optics. They always appear **opposite the sun** and travel with you, so you can never reach the end or walk underneath one. Turn your back to the sun to find them.
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_storm.webp?v=2" alt="A thunderstorm clears and a rainbow appears on its own" width="100%"></p>
 
-They show up when they would in real life:
-- **Most often right after rain stops**
-- Sometimes while it's raining
-- Rarely on clear days, from a distant shower
-- Only when the sun is low enough: mornings and late afternoons
+<p align="center">No commands here. A thunderstorm rolls through, the rain stops, and a rainbow turns up on its own.</p>
 
-The weather also changes how they look. Rainbows after a **thunderstorm** are the brightest and most likely to have a second band. Drizzle gives fainter ones.
+Rainbows appear when they would in real life:
 
-### ✨ Extra details
-- **Subtle twinkling:** occasional soft glints in the bands. Some rainbows are clear and calm instead.
-- **Water reflections:** near the sea, a faint mirror image of the rainbow appears on the water.
-- **Never pixelated:** everything is drawn with smooth gradients and soft, feathered edges.
+- **Most often just after rain stops.** That's when to look.
+- **Sometimes during rain**, and **now and then on a clear day** from a far-off shower.
+- **Only with a low sun**, in the morning or late afternoon. At midday the bow would be below the horizon.
+- **The weather sets the mood.** After a thunderstorm they're at their brightest and most likely to be double. Drizzle gives fainter ones.
 
-### 🚀 Performance
-Built to keep your FPS high. Nothing is drawn when there's no rainbow, and nothing is drawn when you're looking away from it.
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_shapes.webp?v=2" alt="Every shape" width="100%"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_types.png" alt="Rainbow Types"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_double.webp?v=2" alt="A double rainbow" width="100%"></p>
 
-| Type | Rarity |
+<p align="center"><b>Double.</b> A second, fainter bow sits outside the first, with its colours flipped, just like the real thing.</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_giant.webp?v=2" alt="A giant rainbow" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_small.webp?v=2" alt="A small rainbow" width="49%">
+</p>
+
+<p align="center"><b>Giant</b> fills the sky. <b>Small</b> sits low over the horizon.</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_half.webp?v=2" alt="A half rainbow" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_quarter.webp?v=2" alt="A quarter rainbow" width="49%">
+</p>
+
+<p align="center"><b>Half</b> and <b>quarter</b> bows stop short and land in a cloud in mid-air.</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_onecloud.webp?v=2" alt="A one-cloud rainbow" width="100%"></p>
+
+<p align="center"><b>One-cloud</b> rises from a single cloud and fades into open sky.</p>
+
+| Type | How often |
 |---|---|
 | Normal | Common |
-| Double (with Alexander's dark band) | Uncommon |
+| Double | Uncommon |
 | Small | Uncommon |
 | Giant | Uncommon |
 | Half | Rare |
 | One-cloud | Rare |
 | Quarter | Rare |
-| 🐷 **Leprechaun Pig** | Very rare |
+| 🐷 Leprechaun Pig | Very rare |
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_pig.png" alt="Leprechaun Pig"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_optics.webp?v=2" alt="Real optics" width="100%"></p>
 
-Very rarely, a pig in a little green top hat pops out of the first cloud and trots along the whole rainbow, leaving a trail of sparkles. It leaps onto the far cloud, turns to face you, and waves.
+<p align="center">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_chase.webp?v=2" alt="Flying towards a rainbow that never gets closer" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_sink.webp?v=2" alt="The rainbow moving as the sun moves" width="49%">
+</p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_settings.png" alt="Settings"></p>
+<p align="center"><b>You can't catch it.</b> A rainbow always sits opposite the sun and travels with you, so the end never gets closer.<br><b>It follows the sun.</b> As the sun goes down, the bow climbs higher. Once the sun sets, or gets too high, it fades away.</p>
 
-Open with `/rainbow settings`, or through **Mod Menu** if you have it installed.
-- Turn natural rainbows on or off
-- Change how often rainbows appear, their size, and their brightness
-- Turn twinkling, weather effects, reflections and the pig's sparkle trail on or off
-- Choose which rainbow types can appear naturally
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_reflect.webp?v=2" alt="A rainbow reflected on the sea" width="100%"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_commands.png" alt="Commands"></p>
+<p align="center"><b>Reflections.</b> Near open water, a faint mirror image of the bow shows on the sea.</p>
 
-All commands are client-side and work on any server.
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_closeup.webp?v=2" alt="Up close" width="100%"></p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_sparkles.webp?v=2" alt="Glints twinkling in the bands" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_macro.webp?v=2" alt="The soft cloud at the foot of a rainbow" width="49%">
+</p>
+
+<p align="center"><b>Twinkling.</b> Soft glints come and go in the bands. Some rainbows stay calm instead.<br><b>Soft landings.</b> Every bow sits in a feathered puff of cloud.</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_pig.webp?v=2" alt="The pig" width="100%"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_pig.webp?v=2" alt="The leprechaun pig running along a rainbow" width="100%"></p>
+
+<p align="center">Very, very rarely, a pig in a little green top hat pops out of the first cloud and trots the whole length of the rainbow, leaving a trail of sparkles.</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_wave.webp?v=2" alt="The pig waving from the far cloud" width="62%"></p>
+
+<p align="center">It leaps onto the far cloud, turns round, and waves at you.</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_shaders.webp?v=2" alt="Shader ready" width="100%"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_shaders.webp?v=2" alt="The same rainbow with shaders on and off" width="100%"></p>
+
+<p align="center">Works with <b>Iris</b> shader packs as well as plain vanilla. Same rainbow, same moment: shaders on, shaders off.<br>Light on your frame rate: nothing is drawn when there's no rainbow, or when you're looking away from it.</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_settings.webp?v=2" alt="Settings" width="100%"></p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_settings.webp?v=2" alt="The settings screen" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_clear.webp?v=2" alt="A rainbow shrinking back into its clouds" width="49%">
+</p>
+
+<p align="center">Open the settings with <code>/rainbow settings</code>, or from <b>Mod Menu</b> if you have it.<br>Done with a rainbow? <code>/rainbow clear</code> sends it back into its clouds.</p>
+
+| Setting | What it does |
+|---|---|
+| Natural rainbows | Rainbows appear on their own. `/rainbow` always works. |
+| How often | 0.25x to 4x |
+| Size | 70% to 130% |
+| Brightness | 40% to 160% |
+| Twinkling | Glints in the bands |
+| Weather vividness | Brighter after storms, fainter from drizzle |
+| Water reflections | The mirror image on the sea |
+| Pig sparkle trail | The pig's trail of sparkles |
+| Which rainbows can appear | Turn any type on or off |
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_commands.webp?v=2" alt="Commands" width="100%"></p>
+
+All commands are client-side, so they work on any server.
 
 | Command | What it does |
 |---|---|
 | `/rainbow` | Summons a random rainbow |
-| `/rainbow <seconds>` | Summons a random rainbow for that long |
-| `/rainbow <type> [seconds]` | Summons a specific type: `normal`, `double`, `small`, `giant`, `half`, `quarter`, `onecloud`, `pig` |
+| `/rainbow <seconds>` | Summons one for that long (5 to 3600) |
+| `/rainbow <type> [seconds]` | Summons a type: `normal`, `double`, `small`, `giant`, `half`, `quarter`, `onecloud`, `pig` |
 | `/rainbow clear` | Sends the current rainbow away |
 | `/rainbow settings` | Opens the settings |
 
-<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/header_requirements.png" alt="Requirements"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_requirements.webp?v=2" alt="Requirements" width="100%"></p>
 
-- Minecraft **26.4**
-- Fabric Loader
-- Fabric API
-- Mod Menu (optional)
+- **Minecraft 26.4** with **Fabric Loader**
+- **Fabric API**
+- Optional: **Mod Menu** for a settings button, **Iris** for shader packs
+- **Client-side only.** Join any server, vanilla included. The server doesn't need the mod.
+
+<p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_credits.webp?v=2" alt="Credits" width="100%"></p>
+
+<p align="center"><sub>Every clip is real in-game footage of the mod, recorded with <b>Complementary Reimagined</b> by EminGT on Iris and Sodium, then colour-graded and framed.<br>The badge on each clip shows its real playback speed. Any setting changed for the camera is noted on the clip.</sub></p>

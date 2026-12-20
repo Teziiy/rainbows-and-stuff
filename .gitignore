@@ -38,3 +38,9 @@ hs_err_*.log
 replay_*.log
 *.hprof
 *.jfr
+
+# showcase previews
+branding/showcase/media/*_still.png
+branding/showcase/media/icon_32.png
+branding/showcase/media/icon_64.png
+branding/showcase/__pycache__/
