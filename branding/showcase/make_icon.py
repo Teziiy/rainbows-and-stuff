@@ -80,6 +80,9 @@ def main():
     first = pal_frames[0]
     first.save(OUT / "icon.gif", save_all=True, append_images=pal_frames[1:], duration=durations, loop=0,
                disposal=2, optimize=True)
+    # CurseForge flattens GIF logos to one frame in its thumbnails but shows a WebP logo as-is, still animated.
+    big = [f.resize((256, 256), Image.LANCZOS) for f in frames]
+    big[0].save(OUT / "icon.webp", save_all=True, append_images=big[1:], duration=durations, loop=0, quality=90)
     frames[0].save(OUT / "icon.png")
     frames[0].resize((64, 64), Image.LANCZOS).save(OUT / "icon_64.png")
     frames[0].resize((32, 32), Image.LANCZOS).save(OUT / "icon_32.png")
