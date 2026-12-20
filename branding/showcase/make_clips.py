@@ -25,10 +25,10 @@ CLIPS = {
     "c_half": ("type_half", dict(width=HALF, aspect=1.6, ms=50, cy=0.42)),
     "c_quarter": ("type_quarter", dict(width=HALF, aspect=1.6, ms=50, cy=0.42)),
     "c_onecloud": ("type_onecloud", dict(width=FULL, aspect=2.2, ms=50, cy=0.40)),
-    "c_pig": ("pig_run", dict(width=FULL, aspect=2.2, ms=50, cy=0.5)),
-    "c_wave": ("pig_wave", dict(width=HALF, aspect=1.6, ms=100, cx=0.45, cy=0.3, zoom=2.0)),
+    "c_pig": ("pig_run", dict(width=FULL, aspect=2.2, ms=50, cy=0.5, grade_args=dict(bloom=0.06, contrast=1.2, sat=1.22, vignette=0.22))),
+    "c_wave": ("pig_wave", dict(width=HALF, aspect=1.6, ms=100, cx=0.45, cy=0.3, zoom=2.0, grade_args=dict(bloom=0.06, contrast=1.2, sat=1.22, vignette=0.22))),
     "c_sparkles": ("sparkles", dict(width=HALF, aspect=1.6, ms=50, cy=0.5)),
-    "c_macro": ("macro", dict(width=HALF, aspect=1.6, ms=50, cy=0.5, zoom=1.8)),
+    "c_macro": ("macro", dict(width=HALF, aspect=1.6, ms=50, cy=0.5, zoom=1.8, grade_args=dict(bloom=0.06, contrast=1.2, sat=1.22, vignette=0.22))),
     "c_reflect": ("reflect", dict(width=FULL, aspect=2.2, ms=50, cy=0.5, note="Brightness 140%")),
     "c_sink": ("sink", dict(width=HALF, aspect=1.6, ms=60, cy=0.45)),
     "c_clear": ("clear", dict(width=HALF, aspect=1.6, ms=60, cy=0.5)),
@@ -76,8 +76,8 @@ GALLERY = {
     "g_grow": ("grow", dict(ms=50, cy=0.40)),
     "g_storm": ("storm", dict(ms=80, cy=0.40)),
     "g_double": ("double", dict(ms=50, cy=0.36)),
-    "g_pig": ("pig_run", dict(ms=50, cy=0.5)),
-    "g_wave": ("pig_wave", dict(ms=100, cx=0.45, cy=0.3, zoom=1.8)),
+    "g_pig": ("pig_run", dict(ms=50, cy=0.5, grade_args=dict(bloom=0.06, contrast=1.2, sat=1.22, vignette=0.22))),
+    "g_wave": ("pig_wave", dict(ms=100, cx=0.45, cy=0.3, zoom=1.8, grade_args=dict(bloom=0.06, contrast=1.2, sat=1.22, vignette=0.22))),
     "g_giant": ("type_giant", dict(ms=50, cy=0.42)),
     "g_reflect": ("reflect", dict(ms=50, cy=0.5, note="Brightness 140%")),
     "g_sparkles": ("sparkles", dict(ms=50, cy=0.5)),
@@ -93,8 +93,9 @@ def gallery(footage, only):
         if not (footage / src).exists():
             print("missing", src)
             continue
+        opts.setdefault("grade_args", dict(bloom=0.18))
         grade.make_clip(footage / src, OUT / "gallery" / f"{name}.webp", width=960, aspect=16 / 9, quality=80,
-                        grade_args=dict(bloom=0.18), framed=False, **opts)
+                        framed=False, **opts)
 
 
 def main():
@@ -120,7 +121,7 @@ def main():
     if (not only or "c_shaders" in only) and (footage / "shaders").exists():
         wipe(footage / "shaders", OUT / "c_shaders.webp")
     if (not only or "c_settings" in only) and (footage / "settings").exists():
-        still(footage / "settings", OUT / "c_settings.webp", width=HALF, badge="/rainbow settings", box=(0, 0, 854, 480))
+        still(footage / "settings", OUT / "c_settings.webp", width=HALF, aspect=1.6, badge="/rainbow settings", box=(0, 0, 854, 534))
 
 
 if __name__ == "__main__":

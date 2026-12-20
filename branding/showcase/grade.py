@@ -81,7 +81,7 @@ def frame_it(img, badge=None, note=None, radius=22, border=4, glow_px=16):
     body = img.convert("RGBA")
     body.putalpha(rounded_mask(w, h, radius))
     if badge:
-        b = pill(badge, size=max(13, w // 52))
+        b = pill(badge, size=max(20, w // 50))
         body.alpha_composite(b, (int(w * 0.022), int(w * 0.022)))
     if note:
         font = ImageFont.truetype(LABEL, max(11, w // 78))
@@ -99,7 +99,7 @@ def plain(img, badge=None, note=None):
     w, h = img.size
     body = img.convert("RGBA")
     if badge:
-        body.alpha_composite(pill(badge, size=max(13, w // 52)), (int(w * 0.022), int(w * 0.022)))
+        body.alpha_composite(pill(badge, size=max(20, w // 50)), (int(w * 0.022), int(w * 0.022)))
     if note:
         font = ImageFont.truetype(LABEL, max(11, w // 78))
         d = ImageDraw.Draw(body)
