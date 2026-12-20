@@ -102,7 +102,7 @@ Rainbows appear when they would in real life:
 <p align="center"><img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/h_settings.webp?v=3" alt="Settings" width="100%"></p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_settings.webp?v=3" alt="The settings screen" width="49%">
+<img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_settings.webp?v=4" alt="The settings screen" width="49%">
 <img src="https://raw.githubusercontent.com/Teziiy/rainbows-and-stuff/main/branding/showcase/media/c_clear.webp?v=3" alt="A rainbow shrinking back into its clouds" width="49%">
 </p>
 

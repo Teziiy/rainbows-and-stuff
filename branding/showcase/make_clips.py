@@ -121,7 +121,7 @@ def main():
     if (not only or "c_shaders" in only) and (footage / "shaders").exists():
         wipe(footage / "shaders", OUT / "c_shaders.webp")
     if (not only or "c_settings" in only) and (footage / "settings").exists():
-        still(footage / "settings", OUT / "c_settings.webp", width=HALF, aspect=1.6, badge="/rainbow settings", box=(0, 0, 854, 534))
+        still(footage / "settings", OUT / "c_settings.webp", width=HALF, aspect=1.6, box=(0, 0, 854, 534))
 
 
 if __name__ == "__main__":
