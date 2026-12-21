@@ -4,6 +4,8 @@ from style import ROOT, pill
 OUT = ROOT / "media"
 
 BADGES = {
+    "b_modrinth": "MODRINTH",
+    "b_curseforge": "CURSEFORGE",
     "b_github": "SOURCE ON GITHUB",
     "b_issues": "REPORT A BUG",
     "b_licence": "MIT LICENCE",
